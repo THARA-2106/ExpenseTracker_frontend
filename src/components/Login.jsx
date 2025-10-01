@@ -74,12 +74,12 @@ function Login({ onLogin, onSwitch }) {
             {loading ? 'Signing In...' : 'Sign In'}
           </button>
         </form>
-
         <div className="auth-footer">
           <p>Don't have an account?</p>
           <button onClick={onSwitch} className="switch-auth-button" disabled={loading}>
             Create Account
           </button>
+        </div>
       </div>
     </div>
   )
